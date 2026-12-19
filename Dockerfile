@@ -1,4 +1,4 @@
-FROM node:24.22.3-bookworm-slim
+FROM node:24.24.0-bookworm-slim
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev --ignore-scripts && npm cache clean --force
